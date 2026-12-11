@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "name": "Bamboo Desk Organizer",
+    "category": "Office",
+    "price": 450,
+    "ecoScore": 95,
+    "occasion": [
+      "welcome",
+      "anniversary"
+    ],
+    "description": "Reusable bamboo desk organizer",
+    "image": "https://images.unsplash.com/photo-1497215842964-222b430dc094?w=700"
+  },
+  {
+    "id": 2,
+    "name": "Insulated Steel Bottle",
+    "category": "Drinkware",
+    "price": 650,
+    "ecoScore": 92,
+    "occasion": [
+      "welcome",
+      "festival",
+      "conference"
+    ],
+    "description": "Reusable stainless-steel bottle",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=700"
+  },
+  {
+    "id": 3,
+    "name": "Recycled Notebook Set",
+    "category": "Stationery",
+    "price": 280,
+    "ecoScore": 90,
+    "occasion": [
+      "conference",
+      "welcome"
+    ],
+    "description": "Notebook set made with recycled paper",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=700"
+  },
+  {
+    "id": 4,
+    "name": "Organic Cotton Tote",
+    "category": "Accessories",
+    "price": 320,
+    "ecoScore": 88,
+    "occasion": [
+      "festival",
+      "conference"
+    ],
+    "description": "Reusable organic cotton tote bag",
+    "image": "https://images.unsplash.com/photo-1590872899565-7c2f7b3c4f45?w=700"
+  },
+  {
+    "id": 5,
+    "name": "Premium Tea Gift Box",
+    "category": "Food",
+    "price": 780,
+    "ecoScore": 72,
+    "occasion": [
+      "festival",
+      "anniversary"
+    ],
+    "description": "Assorted premium tea gift box",
+    "image": "https://images.unsplash.com/photo-1544787219-7f47abilidade?w=700"
+  },
+  {
+    "id": 6,
+    "name": "Seed Paper Greeting Kit",
+    "category": "Eco Gifts",
+    "price": 190,
+    "ecoScore": 99,
+    "occasion": [
+      "welcome",
+      "festival"
+    ],
+    "description": "Plantable seed-paper greeting cards",
+    "image": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=700"
+  }
+]
